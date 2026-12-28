@@ -1,0 +1,118 @@
+<!-- =========================================================
+       VIEW 1: LANDING PAGE
+       ========================================================= -->
+  <div id="landing-view" class="view view-active" aria-label="Beranda Edukids">
+
+    <!-- Navbar -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand" id="brand-home" aria-label="Edukids Beranda">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" rx="18" fill="#1A756C"/>
+              <!-- Ears -->
+              <ellipse cx="24" cy="21" rx="6.8" ry="12.5" transform="rotate(-8 24 21)" fill="#FFFFFF"/>
+              <ellipse cx="40" cy="21" rx="6.8" ry="12.5" transform="rotate(8 40 21)" fill="#FFFFFF"/>
+              <ellipse cx="24.2" cy="21.5" rx="3.4" ry="8.2" transform="rotate(-8 24.2 21.5)" fill="#FEAEB1"/>
+              <ellipse cx="39.8" cy="21.5" rx="3.4" ry="8.2" transform="rotate(8 39.8 21.5)" fill="#FEAEB1"/>
+              <!-- Head -->
+              <ellipse cx="32" cy="39.5" rx="19" ry="15.5" fill="#FFFFFF"/>
+              <!-- Eyes -->
+              <circle cx="24.5" cy="38" r="2.7" fill="#162126"/>
+              <circle cx="39.5" cy="38" r="2.7" fill="#162126"/>
+              <circle cx="25.3" cy="37" r="0.9" fill="#FFFFFF"/>
+              <circle cx="40.3" cy="37" r="0.9" fill="#FFFFFF"/>
+              <!-- Cheeks -->
+              <ellipse cx="19.2" cy="43.2" rx="3.4" ry="2.2" fill="#F4A9A3" opacity="0.85"/>
+              <ellipse cx="44.8" cy="43.2" rx="3.4" ry="2.2" fill="#F4A9A3" opacity="0.85"/>
+              <!-- Smile -->
+              <path d="M27.5 43.2C28.8 46.2 35.2 46.2 36.5 43.2" stroke="#162126" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-edu">Edu</span><span class="brand-kids">kids</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+          <button type="button" class="nav-link" data-open-modal="about-modal">Tentang Kami</button>
+          <button type="button" class="nav-link" data-go="learning">Learning</button>
+          <button type="button" class="nav-link" data-open-modal="contact-modal">Contact</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">WELCOME TO EDUKIDS</p>
+          <h1 class="hero-title">Learn More,<br>Play More</h1>
+          <p class="hero-subtitle">A Fun Way to Learn Every Day.</p>
+          <p class="hero-description">
+            Edukids menghadirkan pengalaman belajar yang menyenangkan melalui permainan interaktif,
+            ilustrasi menarik, dan berbagai aktivitas seru. Jelajahi dunia matematika dan temukan
+            berbagai pengetahuan baru sambil bermain!
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-yellow" id="btn-start-learning" data-go="learning">
+              Mulai Bermain
+            </button>
+            <button type="button" class="btn btn-orange" id="btn-explore-learning" data-open-modal="howto-modal">
+              Cara Bermain
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-girl-tablet.png"
+            alt="Anak tersenyum memegang tablet berisi halaman permainan Edukids"
+            class="hero-image"
+            width="645"
+            height="790"
+          >
+        </div>
+      </div>
+    </main>
+
+    <!-- Teks berjalan / Menu berjalan di bawah halaman beranda -->
+    <section class="feature-bar" aria-label="Keunggulan Edukids">
+      <div class="ticker-track" aria-label="Fun Learning, Games, Audio Support, Kid Friendly">
+        <div class="ticker-group">
+          <span class="ticker-brand" aria-hidden="true">
+            <span class="ticker-logo-mark">🐰</span>
+            <span class="ticker-wordmark"><strong>Edu</strong><em>kids</em></span>
+          </span>
+          <b>•</b>
+          <span><i>🎮</i> Fun Learning</span>
+          <b>•</b>
+          <span><i>📚</i> Games</span>
+          <b>•</b>
+          <span><i>🔊</i> Audio Support</span>
+          <b>•</b>
+          <span><i>🐰</i> Kid Friendly</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span class="ticker-brand">
+            <span class="ticker-logo-mark">🐰</span>
+            <span class="ticker-wordmark"><strong>Edu</strong><em>kids</em></span>
+          </span>
+          <b>•</b>
+          <span><i>🎮</i> Fun Learning</span>
+          <b>•</b>
+          <span><i>📚</i> Games</span>
+          <b>•</b>
+          <span><i>🔊</i> Audio Support</span>
+          <b>•</b>
+          <span><i>🐰</i> Kid Friendly</span>
+        </div>
+      </div>
+    </section>
+  </div>

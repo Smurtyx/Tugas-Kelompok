@@ -1,0 +1,160 @@
+<!-- =========================================================
+     SHARED UI: MODALS, TOAST, AND GAME EFFECTS
+     ========================================================= -->
+<section class="modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">🐰</span>
+      <h2 id="about-title">Tentang Edukids</h2>
+    </div>
+    <p class="modal-body-text">
+      Edukids adalah ruang belajar ramah anak yang menggabungkan permainan, cerita, dan latihan sederhana
+      agar belajar terasa menyenangkan setiap hari.
+    </p>
+    <div class="about-pills" aria-label="Keunggulan Edukids">
+      <span>🎮 Belajar sambil bermain</span>
+      <span>🔊 Dukungan audio</span>
+      <span>🌟 Ramah anak</span>
+    </div>
+  </div>
+</section>
+
+<section class="modal-backdrop" id="howto-modal" role="dialog" aria-modal="true" aria-labelledby="howto-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">📖</span>
+      <h2 id="howto-title">Cara Bermain</h2>
+    </div>
+    <div class="howto-steps">
+      <div class="howto-box howto-green">
+        <h3>🔢 Matematika</h3>
+        <ol>
+          <li>Pilih permainan Matematika.</li>
+          <li>Baca soal, gunakan petunjuk atau audio jika perlu.</li>
+          <li>Pilih jawaban yang benar untuk lanjut ke soal berikutnya.</li>
+        </ol>
+      </div>
+      <div class="howto-box howto-blue">
+        <h3>🦊 Tebak-tebakan</h3>
+        <ol>
+          <li>Baca petunjuk tentang gambar yang tersembunyi.</li>
+          <li>Pilih jawaban yang paling tepat.</li>
+          <li>Selesaikan 10 soal dan kumpulkan bintang.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="modal-footer-actions">
+      <button type="button" class="btn-soft-blue" id="btn-read-howto">🔊 Bacakan Petunjuk</button>
+    </div>
+  </div>
+</section>
+
+<section class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">✉️</span>
+      <h2 id="contact-title">Hubungi Kami</h2>
+    </div>
+    <p class="modal-body-text">Punya saran untuk Edukids? Kirim pesan melalui formulir ini.</p>
+    <form id="contact-form">
+      <label class="field-label" for="contact-name">Nama</label>
+      <input class="text-input" id="contact-name" name="name" type="text" required>
+      <label class="field-label" for="contact-message">Pesan</label>
+      <textarea class="text-input text-area" id="contact-message" name="message" required></textarea>
+      <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      <div class="modal-footer-actions">
+        <button class="btn-solid-green" type="submit">Kirim Pesan</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="modal-backdrop" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">👤</span>
+      <h2 id="profile-title">Profil Kamu</h2>
+    </div>
+    <div class="profile-avatar-preview" aria-label="Avatar dan jumlah bintang">
+      <img src="assets/lion-avatar.jpg" class="avatar-img" id="hub-avatar-img" alt="Avatar profil">
+      <span class="avatar-emoji-fallback" id="hub-avatar-emoji" hidden></span>
+      <span class="profile-star-count">⭐ <span id="hub-star-badge">0</span></span>
+    </div>
+    <label class="field-label" for="player-name-input">Nama pemain</label>
+    <input class="text-input" id="player-name-input" type="text" maxlength="32" autocomplete="nickname">
+    <p class="field-label">Pilih avatar</p>
+    <div class="avatar-picker" aria-label="Pilihan avatar">
+      <button type="button" class="avatar-choice" data-avatar="lion-img" aria-label="Avatar singa">
+        <img src="assets/lion-avatar.jpg" alt="">
+      </button>
+      <button type="button" class="avatar-choice" data-avatar="🐰" aria-label="Avatar kelinci">🐰</button>
+      <button type="button" class="avatar-choice" data-avatar="🐱" aria-label="Avatar kucing">🐱</button>
+      <button type="button" class="avatar-choice" data-avatar="🐼" aria-label="Avatar panda">🐼</button>
+      <button type="button" class="avatar-choice" data-avatar="🦊" aria-label="Avatar rubah">🦊</button>
+      <button type="button" class="avatar-choice" data-avatar="🐻" aria-label="Avatar beruang">🐻</button>
+    </div>
+    <div class="modal-footer-actions">
+      <button type="button" class="btn-solid-green" id="btn-save-profile">Simpan Profil</button>
+    </div>
+  </div>
+</section>
+
+<section class="modal-backdrop" id="progress-modal" role="dialog" aria-modal="true" aria-labelledby="progress-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">⭐</span>
+      <h2 id="progress-title">Progres Kamu</h2>
+    </div>
+    <div class="profile-summary">
+      <div>
+        <span class="summary-label">Total bintang</span>
+        <span class="summary-value" id="profile-total-stars">⭐ 0</span>
+      </div>
+      <div>
+        <span class="summary-label">Permainan selesai</span>
+        <span class="summary-value" id="profile-games-played">0</span>
+      </div>
+    </div>
+    <div class="modal-footer-actions">
+      <button type="button" class="btn-soft-danger" id="btn-reset-progress">Reset Progres</button>
+    </div>
+  </div>
+</section>
+
+<section class="modal-backdrop" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title" hidden>
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close-modal aria-label="Tutup">×</button>
+    <div class="modal-header-row">
+      <span class="modal-emoji" aria-hidden="true">⚙️</span>
+      <h2 id="settings-title">Pengaturan</h2>
+    </div>
+    <div class="setting-row">
+      <div>
+        <strong>Efek suara</strong>
+        <p>Suara saat menjawab dan berpindah halaman.</p>
+      </div>
+      <label class="switch" aria-label="Aktifkan efek suara">
+        <input type="checkbox" id="toggle-sfx">
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div class="setting-row">
+      <div>
+        <strong>Pembaca soal</strong>
+        <p>Bacakan soal dan petunjuk dengan suara.</p>
+      </div>
+      <label class="switch" aria-label="Aktifkan pembaca soal">
+        <input type="checkbox" id="toggle-voice">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+</section>
+
+<div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>

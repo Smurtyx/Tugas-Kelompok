@@ -1,0 +1,126 @@
+<!-- =========================================================
+       VIEW 2: INTERACTIVE 2-GAME SELECTION HUB (Image 3)
+       ========================================================= -->
+  <section id="learning-view" class="view hub-view" aria-label="Pilih Permainan Edukids" hidden>
+    <img class="learning-kid learning-kid-left" src="assets/learning-boy.png" alt="" aria-hidden="true">
+    <img class="learning-kid learning-kid-right" src="assets/learning-girl.png" alt="" aria-hidden="true">
+
+    <!-- Soft pastel sky decorative layers -->
+    <div class="sky-decor" aria-hidden="true">
+      <span class="cloud cloud-1"></span>
+      <span class="cloud cloud-2"></span>
+      <span class="cloud cloud-3"></span>
+      <span class="star star-1">★</span>
+      <span class="star star-2">✦</span>
+      <span class="star star-3">★</span>
+      <span class="star star-4">✦</span>
+      <span class="star star-5">★</span>
+      <span class="star star-6">✦</span>
+      <span class="star star-7">★</span>
+      <span class="dot dot-1"></span>
+      <span class="dot dot-2"></span>
+      <span class="dot dot-3"></span>
+
+      <!-- Corner pastel botanical leaves -->
+      <svg class="corner-leaves corner-leaves-left" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 198C12 140 28 84 62 56C66 106 54 160 12 198Z" fill="#77D2A2" opacity="0.7"/>
+        <path d="M40 198C56 150 96 116 142 112C120 156 86 184 40 198Z" fill="#9CE1BB" opacity="0.68"/>
+        <path d="M-8 198C-2 152 10 112 24 88C24 128 18 166 -8 198Z" fill="#46B8B8" opacity="0.58"/>
+        <path d="M88 198C104 168 134 150 166 148C148 178 122 194 88 198Z" fill="#C4DF8E" opacity="0.6"/>
+        <path d="M148 198C156 178 176 164 198 166C184 186 168 196 148 198Z" fill="#F6B8D6" opacity="0.58"/>
+      </svg>
+
+      <svg class="corner-leaves corner-leaves-right" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M208 198C208 138 190 80 154 50C150 102 164 158 208 198Z" fill="#8CD5B3" opacity="0.68"/>
+        <path d="M174 198C158 148 118 116 74 114C96 158 128 186 174 198Z" fill="#F5B2D4" opacity="0.6"/>
+        <path d="M226 198C222 150 208 110 190 88C190 128 200 166 226 198Z" fill="#5BC1C6" opacity="0.56"/>
+        <path d="M132 198C118 168 90 150 58 150C74 178 98 194 132 198Z" fill="#C9E29A" opacity="0.55"/>
+        <path d="M78 198C68 180 48 168 28 170C40 188 56 196 78 198Z" fill="#F8C8E0" opacity="0.55"/>
+      </svg>
+
+      <!-- Small floating sprig left middle -->
+      <svg class="side-sprig" viewBox="0 0 64 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 10C22 12 28 22 28 32C18 30 12 22 12 10Z" fill="#63C7AA" opacity="0.72"/>
+        <path d="M36 6C30 16 28 26 30 34C38 28 42 18 36 6Z" fill="#7CD3B5" opacity="0.65"/>
+        <path d="M48 22C38 24 32 30 30 38C40 38 46 32 48 22Z" fill="#8CDAC0" opacity="0.62"/>
+      </svg>
+    </div>
+
+    <div class="hub-stage">
+      <!-- Navigasi Learning sesuai desain baru -->
+      <div class="hub-topbar">
+        <a href="#home" class="hub-brand brand" data-go="home" aria-label="Edukids - Kembali ke Beranda">
+          <span class="brand-icon hub-brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" rx="18" fill="#1A756C"/>
+              <ellipse cx="24" cy="21" rx="6.8" ry="12.5" transform="rotate(-8 24 21)" fill="#FFFFFF"/>
+              <ellipse cx="40" cy="21" rx="6.8" ry="12.5" transform="rotate(8 40 21)" fill="#FFFFFF"/>
+              <ellipse cx="24.2" cy="21.5" rx="3.4" ry="8.2" transform="rotate(-8 24.2 21.5)" fill="#FEAEB1"/>
+              <ellipse cx="39.8" cy="21.5" rx="3.4" ry="8.2" transform="rotate(8 39.8 21.5)" fill="#FEAEB1"/>
+              <ellipse cx="32" cy="39.5" rx="19" ry="15.5" fill="#FFFFFF"/>
+              <circle cx="24.5" cy="38" r="2.7" fill="#162126"/>
+              <circle cx="39.5" cy="38" r="2.7" fill="#162126"/>
+              <path d="M27.5 43.2C28.8 46.2 35.2 46.2 36.5 43.2" stroke="#162126" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-edu">Edu</span><span class="brand-kids">kids</span>
+          </span>
+        </a>
+        <div class="hub-controls">
+          <button type="button" id="btn-open-progress">Progres Kamu</button>
+          <button type="button" id="btn-open-settings">Pengaturan</button>
+          <button type="button" id="btn-open-profile">Profil Kamu</button>
+        </div>
+      </div>
+
+      <div class="learning-heading">
+        <h1>Selamat Datang di <span>🐰 Edukids</span></h1>
+      </div>
+
+      <p class="learning-description">
+        Siap untuk petualangan belajar yang menyenangkan? Di Edukids, kamu bisa bermain sambil belajar matematika
+        dan menjelajahi berbagai permainan tebak-tebakan yang seru. Yuk, pilih permainan favoritmu dan mulai petualanganmu!
+      </p>
+      <h2 class="learning-prompt">SILAHKAN PILIH PERMAINAN YANG KAMU INGINKAN!</h2>
+
+      <!-- Center: Two game cards -->
+      <div class="cards-grid">
+        <!-- Card 1: Matematika -->
+        <article class="game-card card-math" id="card-math" tabindex="0" role="button" aria-label="Mainkan game Matematika">
+          <img src="assets/learning-math-card.png" class="game-card-image" alt="Matematika — Play Now">
+        </article>
+
+        <!-- Card 2: Tebak Tebakan -->
+        <article class="game-card card-tebak" id="card-tebak" tabindex="0" role="button" aria-label="Mainkan game Tebak Tebakan">
+          <img src="assets/learning-tebak-card.png" class="game-card-image" alt="Tebak-tebakan — Play Now">
+        </article>
+      </div>
+
+      <!-- Teks berjalan / menu belajar tanpa tombol -->
+      <div class="learning-ticker" aria-label="Fun Learning, Games, Audio Support, Kid Friendly">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span class="ticker-brand" aria-hidden="true">
+              <span class="ticker-logo-mark">🐰</span>
+              <span class="ticker-wordmark"><strong>Edu</strong><em>kids</em></span>
+            </span>
+            <span><i>•</i> Fun Learning</span>
+            <span><i>•</i> Games</span>
+            <span><i>•</i> Audio Support</span>
+            <span><i>•</i> Kid Friendly</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-brand">
+              <span class="ticker-logo-mark">🐰</span>
+              <span class="ticker-wordmark"><strong>Edu</strong><em>kids</em></span>
+            </span>
+            <span><i>•</i> Fun Learning</span>
+            <span><i>•</i> Games</span>
+            <span><i>•</i> Audio Support</span>
+            <span><i>•</i> Kid Friendly</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
